@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-154744-485B-StelldingerHoltwiescheInfiniteSquareRoots",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "333c89e3dc6aee5ebe465fcce7935b15907310f6736fcadc161c68002d6ceee4",
+      "source": {
+        "revision": "3b77621b311168cc11a323f6e98aa5c982e63ff8",
+        "path": "README.md",
+        "sha256": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6",
+        "authors": [
+          "Peer Stelldinger",
+          "Anna Kathrin Holtwiesche"
+        ],
+        "locator": "OEIS A401045, revision thirty eight, line ten, first sentence, the infinitude question for the roots defined on line five.",
+        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche ask this in A401045. Jason Earls listed the smaller primes in A086776. Open Math Agents records the root and square versions under siddsg7 and gblacher2. The reduction by i-qedaudit needs two estimates. The work of longvvy supplies the upper bound for proper prime powers. The lower bound remains open there."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Is $R$ infinite? Equivalently, is there such a root $k>B$ for every nonnegative integer $B$?",
+          "title": "Are infinitely many squares sums of two primes differing by six?",
+          "value": "An answer must account for the square condition and the fixed prime gap simultaneously."
+        },
+        "zh": {
+          "statement": "设 $R$ 为所有能使 $k^2=p+(p+6)$ 成立的正整数 $k$ 组成的集合，其中 $p$ 和 $p+6$ 都是素数。集合 $R$ 是否为无限集？等价地，对每个非负整数 $B$，是否都有满足条件的 $k>B$？",
+          "title": "有无穷多个平方数能写成两个相差六的素数之和吗？",
+          "value": "问题同时要求素数之差固定、两数之和为完全平方数。"
+        }
+      }
+    }
+  }
 }
