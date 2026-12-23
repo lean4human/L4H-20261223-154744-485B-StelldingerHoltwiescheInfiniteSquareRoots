@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "333c89e3dc6aee5ebe465fcce7935b15907310f6736fcadc161c68002d6ceee4",
-      "source": {
-        "revision": "3b77621b311168cc11a323f6e98aa5c982e63ff8",
-        "path": "README.md",
-        "sha256": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6",
-        "authors": [
-          "Peer Stelldinger",
-          "Anna Kathrin Holtwiesche"
-        ],
-        "locator": "OEIS A401045, revision thirty eight, line ten, first sentence, the infinitude question for the roots defined on line five.",
-        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche ask this in A401045. Jason Earls listed the smaller primes in A086776. Open Math Agents records the root and square versions under siddsg7 and gblacher2. The reduction by i-qedaudit needs two estimates. The work of longvvy supplies the upper bound for proper prime powers. The lower bound remains open there."
-      },
       "reading": {
         "en": {
           "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Is $R$ infinite? Equivalently, is there such a root $k>B$ for every nonnegative integer $B$?",
@@ -36,7 +23,44 @@
           "title": "有无穷多个平方数能写成两个相差六的素数之和吗？",
           "value": "问题同时要求素数之差固定、两数之和为完全平方数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is an allowed bound. The first witness is four. Distinct positive roots give distinct squares.",
+        "correspondence": {
+          "conclusion": "A qualifying root strictly above that bound.",
+          "correspondence": "For natural numbers infinitude equals unboundedness. The square and root questions have the same answer. Zero is an allowed bound. The first witness is four. Distinct positive roots give distinct squares.",
+          "definitions": "Use positive integer roots. The two primes may have other primes between them.",
+          "hypotheses": "An arbitrary natural bound, with no asymptotic hypothesis.",
+          "reviewer": "site-review-1RAYNOZ8aW1qMAy0M3q1V4km-REKOe963ZETRmqfbJA",
+          "scope": "Zero is an allowed bound. The first witness is four. Distinct positive roots give distinct squares.",
+          "source_statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Is $R$ infinite? Equivalently, is there such a root $k>B$ for every nonnegative integer $B$?"
+        },
+        "dependencies": "Natural numbers and primes. Additional definitions as stated in the file. The conditional item uses polynomial evaluation, residues, real logarithms and limits.",
+        "domains": "Use positive integer roots. The two primes may have other primes between them.",
+        "evidence": {
+          "audit_sha256": "0e597c92a32f818c2c89a87155abc4e9f023f81e33e1ba80b926a276e7809644",
+          "owner_pull_request": 1,
+          "proposal_sha256": "02d7417ec3095c883460f9d5e7fe594b53928639985787b3c1ea0b41b0479b6f"
+        },
+        "nonvacuity": "The primes five and eleven give root four. The next pair is forty seven and fifty three.",
+        "preparer": "site-publication-3b77621b311168cc11a323f6e98aa5c982e63ff8",
+        "reviewer": "site-review-1RAYNOZ8aW1qMAy0M3q1V4km-REKOe963ZETRmqfbJA",
+        "source_sha256": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6",
+        "target_digest": "333c89e3dc6aee5ebe465fcce7935b15907310f6736fcadc161c68002d6ceee4"
+      },
+      "source": {
+        "authors": [
+          "Peer Stelldinger",
+          "Anna Kathrin Holtwiesche"
+        ],
+        "locator": "OEIS A401045, revision thirty eight, line ten, first sentence, the infinitude question for the roots defined on line five.",
+        "path": "README.md",
+        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche ask this in A401045. Jason Earls listed the smaller primes in A086776. Open Math Agents records the root and square versions under siddsg7 and gblacher2. The reduction by i-qedaudit needs two estimates. The work of longvvy supplies the upper bound for proper prime powers. The lower bound remains open there.",
+        "revision": "3b77621b311168cc11a323f6e98aa5c982e63ff8",
+        "sha256": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6"
+      },
+      "state": "ready",
+      "target_digest": "333c89e3dc6aee5ebe465fcce7935b15907310f6736fcadc161c68002d6ceee4"
     }
   }
 }
