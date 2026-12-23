@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "with p and p+6 prime",
+      "id": "both",
+      "lean_fragment": "p.Prime ∧ (p + 6).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k^2 = p + (p+6)",
+      "id": "sum",
+      "lean_fragment": "k ^ 2 = p + (p + 6)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "It is not known whether this sequence is infinite.",
+      "id": "infinite",
+      "lean_fragment": "∀ B : ℕ, ∃ k : ℕ, B < k ∧ sixRoot k",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3b77621b311168cc11a323f6e98aa5c982e63ff8",
+  "reading": {
+    "en": {
+      "contribution": "An answer must account for the square condition and the fixed prime gap simultaneously.",
+      "credit": "Peer Stelldinger and Anna Kathrin Holtwiesche ask this in A401045. Jason Earls listed the smaller primes in A086776. Open Math Agents records the root and square versions under siddsg7 and gblacher2. The reduction by i-qedaudit needs two estimates. The work of longvvy supplies the upper bound for proper prime powers. The lower bound remains open there.",
+      "motivation": "The first example is the sum of five and eleven. Do such examples continue indefinitely?",
+      "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Is $R$ infinite? Equivalently, is there such a root $k>B$ for every nonnegative integer $B$?",
+      "title": "Are infinitely many squares sums of two primes differing by six?"
+    },
+    "zh": {
+      "contribution": "问题同时要求素数之差固定、两数之和为完全平方数。",
+      "credit": "Peer Stelldinger 和 Anna Kathrin Holtwiesche 在 A401045 提出此问。Jason Earls 在 A086776 列出较小素数。Open Math Agents 将平方根和平方数版本分别署给 siddsg7 和 gblacher2。i-qedaudit 的归约需要两个估计。longvvy 给出真素数幂的上界，下界仍待解决。",
+      "motivation": "五与十一的和是第一个例子。这类例子会不断出现吗？",
+      "statement": "设 $R$ 为所有能使 $k^2=p+(p+6)$ 成立的正整数 $k$ 组成的集合，其中 $p$ 和 $p+6$ 都是素数。集合 $R$ 是否为无限集？等价地，对每个非负整数 $B$，是否都有满足条件的 $k>B$？",
+      "title": "有无穷多个平方数能写成两个相差六的素数之和吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-154744-485B-StelldingerHoltwiescheInfiniteSquareRoots",
+  "review_scope": {
+    "boundary_cases": "Zero is an allowed bound. The first witness is four. Distinct positive roots give distinct squares.",
+    "correspondence": {
+      "conclusion": "A qualifying root strictly above that bound.",
+      "correspondence": "For natural numbers infinitude equals unboundedness. The square and root questions have the same answer. Zero is an allowed bound. The first witness is four. Distinct positive roots give distinct squares.",
+      "definitions": "Use positive integer roots. The two primes may have other primes between them.",
+      "hypotheses": "An arbitrary natural bound, with no asymptotic hypothesis.",
+      "reviewer": "site-review-1RAYNOZ8aW1qMAy0M3q1V4km-REKOe963ZETRmqfbJA",
+      "scope": "Zero is an allowed bound. The first witness is four. Distinct positive roots give distinct squares.",
+      "source_statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Is $R$ infinite? Equivalently, is there such a root $k>B$ for every nonnegative integer $B$?"
+    },
+    "dependencies": "Natural numbers and primes. Additional definitions as stated in the file. The conditional item uses polynomial evaluation, residues, real logarithms and limits.",
+    "domains": "Use positive integer roots. The two primes may have other primes between them.",
+    "nonvacuity": "The primes five and eleven give root four. The next pair is forty seven and fifty three.",
+    "preparer": "site-publication-3b77621b311168cc11a323f6e98aa5c982e63ff8",
+    "reviewer": "site-review-1RAYNOZ8aW1qMAy0M3q1V4km-REKOe963ZETRmqfbJA",
+    "source_sha256": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6",
+    "target_digest": "333c89e3dc6aee5ebe465fcce7935b15907310f6736fcadc161c68002d6ceee4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Peer Stelldinger",
+      "Anna Kathrin Holtwiesche"
+    ],
+    "locator": "OEIS A401045, revision thirty eight, line ten, first sentence, the infinitude question for the roots defined on line five.",
+    "path": "README.md",
+    "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche ask this in A401045. Jason Earls listed the smaller primes in A086776. Open Math Agents records the root and square versions under siddsg7 and gblacher2. The reduction by i-qedaudit needs two estimates. The work of longvvy supplies the upper bound for proper prime powers. The lower bound remains open there.",
+    "revision": "3b77621b311168cc11a323f6e98aa5c982e63ff8",
+    "sha256": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6"
+  },
+  "source_digest": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6",
+  "sources": {
+    "README.md": {
+      "sha256": "82f177ccec33fd03c88e2ffa78014cb9eb8e7d10904c6516d625a3ca71a7f8f6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\n\ndef sixRoot (k : ℕ) : Prop :=\n  ∃ p : ℕ, p.Prime ∧ (p + 6).Prime ∧ k ^ 2 = p + (p + 6)\n\ndef wishpool_target_prop : Prop :=\n  ∀ B : ℕ, ∃ k : ℕ, B < k ∧ sixRoot k\n",
+    "state": "preparing",
+    "target_digest": "333c89e3dc6aee5ebe465fcce7935b15907310f6736fcadc161c68002d6ceee4"
+  },
+  "target_id": "proposition"
+}
